@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-accent: #c58b45;
+  --color-brand-accentHover: #a8763a;
+  --color-brand-bg: #0b0b0b;
+  --color-brand-surface: #141414;
+  --color-brand-text: #f1f1f1;
+  
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-text font-sans antialiased selection:bg-brand-accent selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@utility glass {
+  @apply bg-brand-surface/40 backdrop-blur-md border border-white/5;
+}
+
+/* Smooth scrolling - Native */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-brand-bg;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-surface rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-brand-accent/50;
+}
