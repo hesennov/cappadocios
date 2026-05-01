@@ -11,21 +11,25 @@ const Story: React.FC = () => {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8 }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight">Tradición de siglos en cada taza.</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight">
+            Tradición de siglos en cada taza.
+          </h2>
+
           <div className="w-16 h-1 bg-brand-accent mx-auto mb-10"></div>
-          
+
           <p className="text-xl leading-relaxed text-neutral-300 font-light mb-8">
-            El café turco no es solo una bebida, es un ritual. Preparado lentamente sobre arena caliente (kumda kahve), 
-            permite una extracción perfecta que resalta los aromas más profundos del grano.
+            El café turco es más que una bebida: es un ritual.
+            Preparado lentamente sobre arena caliente, despierta los aromas más profundos del café.
           </p>
-          
+
           <p className="text-xl leading-relaxed text-neutral-300 font-light">
-            En Cappadocios, traemos esta herencia directamente a las calles de Ciudad de México. 
-            Sin máquinas, sin prisas. Solo agua, café fino, y el calor del desierto.
+            En Cappadocios llevamos esta tradición a las calles de la Ciudad de México.
+            Sin máquinas. Sin prisas.
+            Solo café, agua y tiempo.
           </p>
         </motion.div>
       </div>
-      
+
       {/* Decorative background element */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-accent/5 rounded-full blur-[100px] pointer-events-none" />
     </section>
